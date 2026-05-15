@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="48" height="25" tilewidth="18" tileheight="18" infinite="0" nextlayerid="3" nextobjectid="47">
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" width="48" height="25" tilewidth="18" tileheight="18" infinite="0" nextlayerid="4" nextobjectid="68">
  <editorsettings>
   <export target="platformer-level-1.tmj" format="json"/>
  </editorsettings>
@@ -235,4 +235,20 @@
 123,123,123,123,123,123,123,123,124,63,63,63,63,63,63,122,123,123,123,123,123,123,123,123,123,123,124,63,63,63,63,63,63,122,123,123,123,123,123,123,123,123,123,124,74,74,74,74
 </data>
  </layer>
+ <objectgroup id="3" name="Objects">
+  <object id="47" name="coin" gid="152" x="216.382" y="286.89" width="18" height="18"/>
+  <object id="48" name="coin" gid="152" x="289.085" y="197.222" width="18" height="18"/>
+  <object id="49" name="coin" gid="152" x="394.91" y="125.326" width="18" height="18"/>
+  <object id="50" name="coin" gid="152" x="520.93" y="73.6256" width="18" height="18"/>
+  <object id="51" name="coin" gid="152" x="575.861" y="160.87" width="18" height="18"/>
+  <object id="52" name="coin" gid="152" x="629.178" y="106.746" width="18" height="18"/>
+  <object id="53" name="coin" gid="152" x="681.686" y="125.326" width="18" height="18"/>
+  <object id="54" name="coin" gid="152" x="756.005" y="197.222" width="18" height="18"/>
+  <object id="55" name="coin" gid="152" x="575.861" y="432.298" width="18" height="18"/>
+  <object id="57" name="player_spawn" x="8" y="360">
+   <point/>
+  </object>
+  <object id="65" name="powerup" gid="129" x="431.262" y="286.082" width="18" height="18"/>
+  <object id="67" name="powerup" gid="129" x="701.074" y="321.626" width="18" height="18"/>
+ </objectgroup>
 </map>
